@@ -1,0 +1,8 @@
+{
+  "description": "Bind a coordinate once with helios(lat, lng) and compare at(), getTimes(), and position().",
+  "mode": "hybrid",
+  "editable": true,
+  "output": {
+    "mode": "json"
+  }
+}

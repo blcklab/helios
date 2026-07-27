@@ -1,0 +1,26 @@
+{
+  "description": "Scan a full day and return only the moments when Helios changes between night, dawn, morning, day, and sunset.",
+  "mode": "hybrid",
+  "editable": true,
+  "output": {
+    "mode": "table",
+    "fields": [
+      {
+        "id": "time",
+        "label": "Approx. transition"
+      },
+      {
+        "id": "phase",
+        "label": "New phase"
+      },
+      {
+        "id": "altitude",
+        "label": "Altitude"
+      },
+      {
+        "id": "intensity",
+        "label": "Intensity"
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "description": "Visualize civil dawn, sunrise, solar noon, sunset, and civil dusk in the selected display timezone.",
+  "mode": "hybrid",
+  "editable": true,
+  "output": {
+    "mode": "html",
+    "field": "html"
+  }
+}

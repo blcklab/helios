@@ -1,0 +1,8 @@
+{
+  "description": "Repeat an identical evaluation and compare normalized outputs to verify deterministic behavior.",
+  "mode": "hybrid",
+  "editable": true,
+  "output": {
+    "mode": "json"
+  }
+}

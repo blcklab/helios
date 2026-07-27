@@ -1,0 +1,9 @@
+{
+  "description": "Generate real direction and intensity values ready to assign to common 3D engine lights.",
+  "mode": "hybrid",
+  "editable": true,
+  "output": {
+    "mode": "html",
+    "field": "html"
+  }
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "lat",
+    "label": "Latitude",
+    "type": "number",
+    "default": 14.5995,
+    "min": -90,
+    "max": 90,
+    "step": 0.0001
+  },
+  {
+    "id": "lng",
+    "label": "Longitude",
+    "type": "number",
+    "default": 120.9842,
+    "min": -180,
+    "max": 180,
+    "step": 0.0001
+  },
+  {
+    "id": "date",
+    "label": "UTC date",
+    "type": "date",
+    "default": "2026-06-22",
+    "required": true
+  },
+  {
+    "id": "hour",
+    "label": "UTC hour",
+    "type": "select",
+    "default": 4,
+    "options": [
+      {
+        "label": "00:00 UTC",
+        "value": 0
+      },
+      {
+        "label": "02:00 UTC",
+        "value": 2
+      },
+      {
+        "label": "04:00 UTC",
+        "value": 4
+      },
+      {
+        "label": "06:00 UTC",
+        "value": 6
+      },
+      {
+        "label": "08:00 UTC",
+        "value": 8
+      },
+      {
+        "label": "10:00 UTC",
+        "value": 10
+      },
+      {
+        "label": "12:00 UTC",
+        "value": 12
+      },
+      {
+        "label": "14:00 UTC",
+        "value": 14
+      },
+      {
+        "label": "16:00 UTC",
+        "value": 16
+      },
+      {
+        "label": "18:00 UTC",
+        "value": 18
+      },
+      {
+        "label": "20:00 UTC",
+        "value": 20
+      },
+      {
+        "label": "22:00 UTC",
+        "value": 22
+      }
+    ]
+  },
+  {
+    "id": "timezone",
+    "label": "Display timezone",
+    "type": "timezone",
+    "default": "browser"
+  },
+  {
+    "id": "step",
+    "label": "Step minutes",
+    "type": "select",
+    "default": 15,
+    "options": [
+      {
+        "label": "5 minutes",
+        "value": 5
+      },
+      {
+        "label": "15 minutes",
+        "value": 15
+      },
+      {
+        "label": "30 minutes",
+        "value": 30
+      },
+      {
+        "label": "60 minutes",
+        "value": 60
+      }
+    ]
+  },
+  {
+    "id": "samples",
+    "label": "Samples",
+    "type": "number",
+    "default": 8,
+    "min": 2,
+    "max": 24,
+    "step": 1
+  }
+]

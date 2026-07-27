@@ -1,0 +1,9 @@
+{
+  "description": "Translate altitude and azimuth into a readable compass direction while preserving the raw Helios angles.",
+  "mode": "hybrid",
+  "editable": true,
+  "output": {
+    "mode": "html",
+    "field": "html"
+  }
+}

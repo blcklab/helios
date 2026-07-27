@@ -1,0 +1,30 @@
+{
+  "description": "Sample the middle of every month to compare sunrise, sunset, and daylight duration across a year.",
+  "mode": "hybrid",
+  "editable": true,
+  "output": {
+    "mode": "table",
+    "fields": [
+      {
+        "id": "month",
+        "label": "Month"
+      },
+      {
+        "id": "sunrise",
+        "label": "Sunrise"
+      },
+      {
+        "id": "sunset",
+        "label": "Sunset"
+      },
+      {
+        "id": "daylight",
+        "label": "Daylight"
+      },
+      {
+        "id": "hours",
+        "label": "Hours"
+      }
+    ]
+  }
+}

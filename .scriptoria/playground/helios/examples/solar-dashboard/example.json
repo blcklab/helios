@@ -1,0 +1,9 @@
+{
+  "description": "Explore events, position, direction, and empirical lighting in one secure visual dashboard.",
+  "mode": "hybrid",
+  "editable": true,
+  "output": {
+    "mode": "html",
+    "field": "html"
+  }
+}

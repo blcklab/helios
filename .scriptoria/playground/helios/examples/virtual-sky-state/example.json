@@ -1,0 +1,9 @@
+{
+  "description": "Derive a lightweight scene state from Helios phase, direction, intensity, and RGB for a virtual-world renderer.",
+  "mode": "hybrid",
+  "editable": true,
+  "output": {
+    "mode": "html",
+    "field": "html"
+  }
+}

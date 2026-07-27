@@ -1,0 +1,34 @@
+{
+  "description": "Sample altitude, intensity, color temperature, and RGB every two hours through a complete day.",
+  "mode": "hybrid",
+  "editable": true,
+  "output": {
+    "mode": "table",
+    "fields": [
+      {
+        "id": "time",
+        "label": "Time"
+      },
+      {
+        "id": "phase",
+        "label": "Phase"
+      },
+      {
+        "id": "altitude",
+        "label": "Altitude"
+      },
+      {
+        "id": "intensity",
+        "label": "Intensity"
+      },
+      {
+        "id": "kelvin",
+        "label": "Kelvin"
+      },
+      {
+        "id": "rgb",
+        "label": "RGB"
+      }
+    ]
+  }
+}

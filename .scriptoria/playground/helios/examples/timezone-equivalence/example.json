@@ -1,0 +1,34 @@
+{
+  "description": "Prove that two differently formatted Date strings representing the same instant produce the same solar position.",
+  "mode": "hybrid",
+  "editable": true,
+  "output": {
+    "mode": "cards",
+    "fields": [
+      {
+        "id": "sameinstant",
+        "label": "Same UTC instant"
+      },
+      {
+        "id": "altitudedelta",
+        "label": "Altitude delta"
+      },
+      {
+        "id": "azimuthdelta",
+        "label": "Azimuth delta"
+      },
+      {
+        "id": "phasea",
+        "label": "First phase"
+      },
+      {
+        "id": "phaseb",
+        "label": "Second phase"
+      },
+      {
+        "id": "isoequivalent",
+        "label": "Positions identical"
+      }
+    ]
+  }
+}

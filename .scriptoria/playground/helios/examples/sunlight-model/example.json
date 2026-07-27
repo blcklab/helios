@@ -1,0 +1,9 @@
+{
+  "description": "Inspect Helios intensity, color temperature, and normalized RGB as a visual light sample.",
+  "mode": "hybrid",
+  "editable": true,
+  "output": {
+    "mode": "html",
+    "field": "html"
+  }
+}

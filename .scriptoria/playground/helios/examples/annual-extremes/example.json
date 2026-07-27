@@ -1,0 +1,34 @@
+{
+  "description": "Scan every day in a year to find the longest and shortest sunrise-to-sunset durations for a location.",
+  "mode": "hybrid",
+  "editable": true,
+  "output": {
+    "mode": "cards",
+    "fields": [
+      {
+        "id": "longestdate",
+        "label": "Longest-day date"
+      },
+      {
+        "id": "longestdaylight",
+        "label": "Longest daylight"
+      },
+      {
+        "id": "shortestdate",
+        "label": "Shortest-day date"
+      },
+      {
+        "id": "shortestdaylight",
+        "label": "Shortest daylight"
+      },
+      {
+        "id": "latitude",
+        "label": "Latitude"
+      },
+      {
+        "id": "longitude",
+        "label": "Longitude"
+      }
+    ]
+  }
+}

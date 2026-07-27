@@ -1,0 +1,30 @@
+{
+  "description": "Inspect the normalized Y-up direction vector used by Three.js, Babylon.js, WebGL, and other renderers.",
+  "mode": "hybrid",
+  "editable": true,
+  "output": {
+    "mode": "cards",
+    "fields": [
+      {
+        "id": "x",
+        "label": "X \u00b7 East"
+      },
+      {
+        "id": "y",
+        "label": "Y \u00b7 Up"
+      },
+      {
+        "id": "z",
+        "label": "Z \u00b7 North"
+      },
+      {
+        "id": "length",
+        "label": "Vector length"
+      },
+      {
+        "id": "convention",
+        "label": "Coordinate convention"
+      }
+    ]
+  }
+}

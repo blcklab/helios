@@ -1,0 +1,42 @@
+{
+  "description": "Evaluate the complete Helios state for a location and instant, then inspect the most useful values as cards.",
+  "mode": "hybrid",
+  "editable": true,
+  "output": {
+    "mode": "cards",
+    "fields": [
+      {
+        "id": "phase",
+        "label": "Solar phase"
+      },
+      {
+        "id": "altitude",
+        "label": "Altitude"
+      },
+      {
+        "id": "azimuth",
+        "label": "Azimuth"
+      },
+      {
+        "id": "intensity",
+        "label": "Light intensity"
+      },
+      {
+        "id": "kelvin",
+        "label": "Color temperature"
+      },
+      {
+        "id": "sunrise",
+        "label": "Sunrise"
+      },
+      {
+        "id": "sunset",
+        "label": "Sunset"
+      },
+      {
+        "id": "daylight",
+        "label": "Daylight"
+      }
+    ]
+  }
+}

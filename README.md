@@ -163,8 +163,6 @@ When running `getTimes()`, the returned evaluation follows this strict structure
   dusk: Date,           // Civil dusk (Sun reaches -6° altitude)
 
   dayLength: number,    // Daylight duration in milliseconds
-  sunProgress: number,  // Day progression index normalized 0 (sunrise) to 1 (sunset)
-
   phase: 'night' | 'dawn' | 'morning' | 'day' | 'sunset',
 
   position: {
@@ -277,6 +275,12 @@ const { getTimes } = require("@blcklab/helios");
 
 ---
 
+## Documentation
+
+- [Documentation index](docs/index.md)
+- [Interactive Playground](docs/playground.md)
+
+---
 
 ## License
 

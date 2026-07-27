@@ -1,0 +1,144 @@
+{
+  "$schema": "https://scriptoria.dev/schemas/v0.16/playground.schema.json",
+  "title": "Helios Playground",
+  "description": "Interactive solar-event, position, direction, lighting, simulation, and reliability examples for Helios.",
+  "defaultPlugin": "helios",
+  "plugins": [
+    {
+      "id": "helios",
+      "label": "Helios",
+      "description": "Deterministic solar modeling for sunrise, sunset, twilight, position, direction, and real-time lighting.",
+      "adapter": "module",
+      "asset": {
+        "provider": "jsdelivr-npm",
+        "package": "@blcklab/helios",
+        "version": "1.1.6",
+        "path": "dist/index.js"
+      },
+      "examplesRoot": ".scriptoria/playground/helios/examples",
+      "defaultExample": "solar-dashboard",
+      "examples": [
+        {
+          "id": "basic-snapshot",
+          "label": "Basic Solar Snapshot",
+          "group": "Getting Started",
+          "order": 10
+        },
+        {
+          "id": "solar-dashboard",
+          "label": "Solar Dashboard",
+          "group": "Getting Started",
+          "order": 20
+        },
+        {
+          "id": "calculator-factory",
+          "label": "Bound Calculator API",
+          "group": "Getting Started",
+          "order": 30
+        },
+        {
+          "id": "event-timeline",
+          "label": "Solar Event Timeline",
+          "group": "Solar Events",
+          "order": 40
+        },
+        {
+          "id": "civil-twilight",
+          "label": "Civil Twilight Windows",
+          "group": "Solar Events",
+          "order": 50
+        },
+        {
+          "id": "seasonal-daylight",
+          "label": "Seasonal Daylight Calendar",
+          "group": "Solar Events",
+          "order": 60
+        },
+        {
+          "id": "polar-day-night",
+          "label": "Polar Day & Night",
+          "group": "Solar Events",
+          "order": 70
+        },
+        {
+          "id": "sun-position",
+          "label": "Sun Position Compass",
+          "group": "Position & Direction",
+          "order": 80
+        },
+        {
+          "id": "direction-vector",
+          "label": "3D Direction Vector",
+          "group": "Position & Direction",
+          "order": 90
+        },
+        {
+          "id": "hourly-sun-path",
+          "label": "Hourly Sun Path",
+          "group": "Position & Direction",
+          "order": 100
+        },
+        {
+          "id": "world-comparison",
+          "label": "World Position Comparison",
+          "group": "Position & Direction",
+          "order": 110
+        },
+        {
+          "id": "sunlight-model",
+          "label": "Sunlight Model",
+          "group": "Lighting & Simulation",
+          "order": 120
+        },
+        {
+          "id": "lighting-curve",
+          "label": "Daily Lighting Curve",
+          "group": "Lighting & Simulation",
+          "order": 130
+        },
+        {
+          "id": "engine-integration",
+          "label": "Three.js & Babylon.js",
+          "group": "Lighting & Simulation",
+          "order": 140
+        },
+        {
+          "id": "virtual-sky-state",
+          "label": "Virtual Sky State",
+          "group": "Lighting & Simulation",
+          "order": 150
+        },
+        {
+          "id": "frame-update-series",
+          "label": "Frame Update Series",
+          "group": "Lighting & Simulation",
+          "order": 160
+        },
+        {
+          "id": "phase-transitions",
+          "label": "Phase Transitions",
+          "group": "Time & Reliability",
+          "order": 170
+        },
+        {
+          "id": "annual-extremes",
+          "label": "Annual Daylight Extremes",
+          "group": "Time & Reliability",
+          "order": 180
+        },
+        {
+          "id": "timezone-equivalence",
+          "label": "Timezone Equivalence",
+          "group": "Time & Reliability",
+          "order": 190
+        },
+        {
+          "id": "deterministic-results",
+          "label": "Deterministic Results",
+          "group": "Time & Reliability",
+          "order": 200
+        }
+      ]
+    }
+  ]
+}

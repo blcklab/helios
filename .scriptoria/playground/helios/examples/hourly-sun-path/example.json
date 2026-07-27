@@ -1,0 +1,9 @@
+{
+  "description": "Sample a complete UTC day and visualize altitude, phase, and light intensity hour by hour.",
+  "mode": "hybrid",
+  "editable": true,
+  "output": {
+    "mode": "html",
+    "field": "html"
+  }
+}

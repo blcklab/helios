@@ -1,0 +1,17 @@
+[
+  {
+    "id": "year",
+    "label": "Year",
+    "type": "number",
+    "default": 2026,
+    "min": 2000,
+    "max": 2100,
+    "step": 1
+  },
+  {
+    "id": "timezone",
+    "label": "Display timezone",
+    "type": "timezone",
+    "default": "browser"
+  }
+]

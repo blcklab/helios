@@ -1,0 +1,38 @@
+{
+  "description": "Evaluate the same instant across major world locations to compare phase, altitude, direction, and daylight.",
+  "mode": "hybrid",
+  "editable": true,
+  "output": {
+    "mode": "table",
+    "fields": [
+      {
+        "id": "location",
+        "label": "Location"
+      },
+      {
+        "id": "phase",
+        "label": "Phase"
+      },
+      {
+        "id": "altitude",
+        "label": "Altitude"
+      },
+      {
+        "id": "azimuth",
+        "label": "Azimuth"
+      },
+      {
+        "id": "intensity",
+        "label": "Intensity"
+      },
+      {
+        "id": "sunrise",
+        "label": "Sunrise"
+      },
+      {
+        "id": "sunset",
+        "label": "Sunset"
+      }
+    ]
+  }
+}

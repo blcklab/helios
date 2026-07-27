@@ -1,0 +1,9 @@
+{
+  "description": "Measure the morning and evening civil-twilight windows returned by Helios, including polar null handling.",
+  "mode": "hybrid",
+  "editable": true,
+  "output": {
+    "mode": "html",
+    "field": "html"
+  }
+}

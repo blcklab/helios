@@ -1,0 +1,42 @@
+{
+  "description": "Reuse one bound calculator across a short simulation and inspect the values a render loop would consume.",
+  "mode": "hybrid",
+  "editable": true,
+  "output": {
+    "mode": "table",
+    "fields": [
+      {
+        "id": "frame",
+        "label": "Frame"
+      },
+      {
+        "id": "time",
+        "label": "Time"
+      },
+      {
+        "id": "phase",
+        "label": "Phase"
+      },
+      {
+        "id": "altitude",
+        "label": "Altitude"
+      },
+      {
+        "id": "x",
+        "label": "X"
+      },
+      {
+        "id": "y",
+        "label": "Y"
+      },
+      {
+        "id": "z",
+        "label": "Z"
+      },
+      {
+        "id": "intensity",
+        "label": "Intensity"
+      }
+    ]
+  }
+}

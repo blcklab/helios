@@ -1,0 +1,38 @@
+{
+  "description": "Compare summer and winter behavior where sunrise, sunset, dawn, or dusk may legitimately be null.",
+  "mode": "hybrid",
+  "editable": true,
+  "output": {
+    "mode": "table",
+    "fields": [
+      {
+        "id": "location",
+        "label": "Location"
+      },
+      {
+        "id": "season",
+        "label": "Season"
+      },
+      {
+        "id": "phase",
+        "label": "Phase"
+      },
+      {
+        "id": "altitude",
+        "label": "Altitude"
+      },
+      {
+        "id": "sunrise",
+        "label": "Sunrise"
+      },
+      {
+        "id": "sunset",
+        "label": "Sunset"
+      },
+      {
+        "id": "daylight",
+        "label": "Daylight"
+      }
+    ]
+  }
+}
