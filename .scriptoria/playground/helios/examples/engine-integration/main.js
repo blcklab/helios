@@ -126,7 +126,7 @@ export function run({ module, inputs }) {
   const z = round(result.direction.z, 6)
   const intensity = round(result.light.intensity, 6)
   const three = `directionalLight.position.set(${x}, ${y}, ${z})\ndirectionalLight.intensity = ${intensity}`
-  const babylon = `light.direction = new BABYLON.Vector3(${x}, ${y}, ${z})\nlight.intensity = ${intensity}`
+  const babylon = `light.direction = new BABYLON.Vector3(${-x}, ${-y}, ${-z})\nlight.intensity = ${intensity}`
 
   return {
     html: `<div><p><strong>Three.js</strong></p><pre><code>${escapeHtml(three)}</code></pre><p><strong>Babylon.js</strong></p><pre><code>${escapeHtml(babylon)}</code></pre><table><tbody><tr><th>Color temperature</th><td>${Math.round(result.light.colorTemperature)} K</td></tr><tr><th>RGB</th><td>${round(result.light.rgb.r, 4)}, ${round(result.light.rgb.g, 4)}, ${round(result.light.rgb.b, 4)}</td></tr></tbody></table></div>`,
